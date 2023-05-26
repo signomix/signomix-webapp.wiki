@@ -1,3 +1,3 @@
 # Menu
-[Home](home)
-Features
+- [Home](/)
+- [Features](features)
